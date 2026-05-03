@@ -11,7 +11,7 @@ Principal Senior Engineer with over **18 years** of experience in Microsoft .NET
 ### 🚀 Key Projects
 
 - **[Luware SaaS Call Center](https://luware.com/)**: Principal Senior Engineer for a scalable SaaS solution based on Microsoft Teams, leveraging AKS, Kubernetes, and .NET Core.
-- **[Defibrillator Database](https://github.com/CroixANI)**: Technical Leader for a system designed to increase survival rates from out-of-hospital cardiac arrest (OHCA) by providing public defibrillator information.
+- **Defibrillator Database**: Technical Leader for a system designed to increase survival rates from out-of-hospital cardiac arrest (OHCA) by providing public defibrillator information.
 - **Work Permit System**: Led the development of a critical risk management system to coordinate non-routine work activities on company assets.
 
 ---
